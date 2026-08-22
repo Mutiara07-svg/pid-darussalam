@@ -106,3 +106,4 @@ Di Vercel:
 - Root Directory: `web`
 - `main` → Production Deployment
 - `staging` dan `feature/*` → Preview Deployment
+staging deployment test
