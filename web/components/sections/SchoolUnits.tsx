@@ -59,13 +59,25 @@ export default function SchoolUnits() {
                     >
                       <InstagramIcon className="h-6 w-6" />
                     </a>
-                    <Link
-                      href={`/unit-sekolah/${unit.slug}`}
-                      className="unit-icon-button unit-arrow-button"
-                      aria-label={`Buka halaman ${unit.name}`}
-                    >
-                      <ArrowRight />
-                    </Link>
+                    {unit.websiteUrl ? (
+                      <a
+                        href={unit.websiteUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="unit-icon-button unit-arrow-button"
+                        aria-label={`Buka situs ${unit.name}`}
+                      >
+                        <ArrowRight />
+                      </a>
+                    ) : (
+                      <Link
+                        href={`/unit-sekolah/${unit.slug}`}
+                        className="unit-icon-button unit-arrow-button"
+                        aria-label={`Buka halaman ${unit.name}`}
+                      >
+                        <ArrowRight />
+                      </Link>
+                    )}
                   </div>
                 </div>
               </article>
