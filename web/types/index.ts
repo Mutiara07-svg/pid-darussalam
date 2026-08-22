@@ -9,6 +9,7 @@ export type SchoolUnit = {
   imageSrc: string;
   whatsappUrl: string;
   instagramUrl: string;
+  websiteUrl?: string;
 };
 
 export type FacilityItem = {

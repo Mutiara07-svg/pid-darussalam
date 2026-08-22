@@ -8,12 +8,16 @@ export const siteConfig = {
 
   // Path sudah disesuaikan dengan nama file yang kamu tunjukkan.
   // Tinggal upload file tersebut ke folder public yang tercantum di README.
-  logoSrc: "/images/branding/logo-pid.png",
+  logoIconSrc: "/images/branding/logo-pid-icon.png",
   heroImageSrc: "/images/hero/akram-2025.png",
 
   addresses: {
-    cikunir: ["Jl. Cikunir Raya No.2A, Kel. Jaka Mulya, Kec. Bekasi Selatan, Kota Bekasi (17146)"],
-    pekayon: ["Jl. Mahoni Blok C, Kel. Pekayon Jaya, Kec. Bekasi Selatan, Kota Bekasi (17148)"],
+    cikunir: [
+      "Jl. Cikunir Raya No.2A, Kel. Jaka Mulya, Kec. Bekasi Selatan, Kota Bekasi (17146)",
+    ],
+    pekayon: [
+      "Jl. Mahoni Blok C, Kel. Pekayon Jaya, Kec. Bekasi Selatan, Kota Bekasi (17148)",
+    ],
   },
 
   // Isi sendiri ketika tautan resminya sudah siap.
