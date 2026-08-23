@@ -26,9 +26,13 @@ Kode sekarang sudah menunggu nama file persis seperti yang sudah ditentukan. Kam
 ```text
 web/public/images/
 ├── branding/
-│   └── logo-pid.png
+│   └── logo-pid-icon.png
 ├── hero/
-│   └── akram-2025.png
+│   ├── upacara-kemerdekaan-1.jpg
+│   ├── upacara-kemerdekaan-2.jpg
+│   ├── upacara-kemerdekaan-3.jpg
+│   ├── upacara-kemerdekaan-4.jpg
+│   └── upacara-kemerdekaan-5.jpg
 ├── facilities/
 │   ├── cikunir/
 │   │   ├── Kelas-1.jpg
