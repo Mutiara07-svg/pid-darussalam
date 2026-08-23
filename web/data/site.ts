@@ -9,7 +9,13 @@ export const siteConfig = {
   // Path sudah disesuaikan dengan nama file yang kamu tunjukkan.
   // Tinggal upload file tersebut ke folder public yang tercantum di README.
   logoIconSrc: "/images/branding/logo-pid-icon.png",
-  heroImageSrc: "/images/hero/akram-2025.png",
+  heroImages: [
+    "/images/hero/upacara-kemerdekaan-1.jpg",
+    "/images/hero/upacara-kemerdekaan-2.jpg",
+    "/images/hero/upacara-kemerdekaan-3.jpg",
+    "/images/hero/upacara-kemerdekaan-4.jpg",
+    "/images/hero/upacara-kemerdekaan-5.jpg",
+  ],
 
   addresses: {
     cikunir: [
